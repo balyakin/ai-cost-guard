@@ -1,0 +1,27 @@
+{
+  "name": "ai-cost-guard",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Evgeny Balyakin",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace @acg/proxy\" \"npm run dev --workspace @acg/web\"",
+    "dev:proxy": "npm run dev --workspace @acg/proxy",
+    "dev:web": "npm run dev --workspace @acg/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "db:generate": "npm run db:generate --workspace @acg/db",
+    "db:push": "npm run db:push --workspace @acg/db",
+    "seed": "npm run seed --workspace @acg/proxy"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
