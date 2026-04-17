@@ -1,4 +1,4 @@
-# AI Cost Guard (Revenue-First MVP)
+# AI Cost Guard
 
 Inline proxy + dashboard that protect LLM spend with hard caps, pre-request reservation, and ROI analytics.
 
